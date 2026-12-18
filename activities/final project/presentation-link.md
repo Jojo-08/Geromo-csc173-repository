@@ -5,5 +5,4 @@
 
 ## Video Links
 - **Presentation + Demo Video (5 min):** [Add YouTube / Google Drive link here] (`CSC173_Geromo_Final.mp4`)
-- **Standalone System Demo Video:** [Add link or `demo/TabSight_Demo.mp4` here]
 - **Slide Deck (optional):** [Add Google Slides / PDF link here]
